@@ -3,9 +3,9 @@
 I checked four hotel companies' earnings releases against their SEC filings. Reported figures matched. Adjusted profits did not match reported ones, and in Q4 2025 they were \$131M to \$250M higher.
 
 **Read the guides**
-- [One-page guide for newer readers](guides/Hotel_Earnings_Guide_Short.pdf)
-- [Full 3-page guide](guides/Hotel_Earnings_Guide.pdf)
-- [Analysis notebook](notebooks/sec-hotels-finpr.ipynb)
+- [One-page guide for newer readers](Hotel_Earnings_Guide_Short.pdf)
+- [Full 3-page guide](Hotel_Earnings_Guide.pdf)
+- [Analysis notebook](sec-hotels-finpr.ipynb)
 
 ## The question
 
