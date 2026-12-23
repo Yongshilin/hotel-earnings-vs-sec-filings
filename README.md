@@ -33,6 +33,20 @@ Do the numbers in a hotel company's earnings release agree with what the company
 - Hyatt and Wyndham reported Q4 2025 losses but showed adjusted profits.
 - Each company defines "adjusted" differently, so adjusted figures are not directly comparable across companies.
 
+## Outputs
+
+![Net margin by quarter](outputs/net_margin_by_quarter.png)
+
+- [Table 1: Net margin %](outputs/table1_net_margin_pct.csv)
+- [Table 2: Q4 2025 reported vs. adjusted net income](outputs/table2_q4_2025_reported_vs_adjusted.csv)
+- [Table 3: Adjusted EBITDA ($M)](outputs/table3_adjusted_ebitda_M.csv)
+- [Table 4: Adjusted EBITDA margin %](outputs/table4_adjusted_ebitda_margin_pct.csv)
+- [Q4 2025 reported vs. adjusted (chart data)](outputs/q4_2025_reported_vs_adjusted.csv)
+- [Adjusted EBITDA by quarter](outputs/adjusted_ebitda_by_quarter.csv)
+- [Source check, all rows](outputs/source_check_all.csv)
+- [Data log](outputs/data_log.csv)
+
+
 ## Repository contents
 
 ```
