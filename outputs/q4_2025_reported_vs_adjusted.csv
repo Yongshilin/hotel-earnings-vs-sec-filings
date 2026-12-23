@@ -1,0 +1,5 @@
+company,gaap_net_income_M,adjusted_measure,adjusted_value_M,total_adjustments_M,adjusted_ni_M,stated_items,bridge_check,gap_M
+Hilton,297,Adjusted net income,487,190,487,Net income attributable to Hilton stockholders; special items after tax 190 (removes cost reimbursement revenue/reimbursed expenses); Adjusted EBITDA 946 reported separately,True,190
+Hyatt,-20,Adjusted net income,126,146,126,"Special items: transaction/integration 43, fund deficits 22, impairments 17; Playa net loss -80",True,146
+Marriott,445,Adjusted net income,695,250,695,"Excludes cost reimbursement, restructuring/merger charges, Sonder termination",True,250
+Wyndham,-60,Adjusted net income,71,131,71,Impairment 86 + Revo-related 74 + other; after-tax adjustments 131,True,131

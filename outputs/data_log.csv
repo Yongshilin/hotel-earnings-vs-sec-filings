@@ -1,0 +1,14 @@
+item,detail,note
+Dataset,SEC financial statement data (Kaggle: /kaggle/input/datasets/yurilynn/financialpr/financialpr),"Source for revenue, net income and diluted EPS checks"
+SEC folder 2025q4,Q3 2025 10-Qs,Single-quarter values
+SEC folder 2026q1,FY2025 10-Ks,Used with Q3 10-Qs to derive Q4 2025
+SEC folder 2026q2,Q1 2026 10-Qs,Single-quarter values
+SEC folder 2026q3,Q2 2026 10-Qs,Single-quarter values
+Release figures,Typed by hand from each earnings release (Exhibit 99.1),"Revenue, net income, diluted EPS, adjusted measures; source URLs to be added"
+Q4 2025 derivation,Full year minus nine months,Revenue and net income match releases for all four; EPS is approximate
+Wyndham Q4 2025 EPS,Release -0.80 vs derived -0.76 (difference 0.04),Subtraction method and changing share counts; revenue and net income match exactly
+Hilton net income,Attributable to Hilton stockholders,Total net income is 1M higher in Q3 (421 vs 420) and in Q4 (298 vs 297) because of noncontrolling interests
+Hyatt Adjusted EBITDA,Definition changed in Q1 2026,"Q3 and Q4 2025 shown recast (278, 278); originally reported 291, 292"
+Adjusted EBITDA,Not in SEC financial statement data,Taken from releases only; each company defines it differently
+EBITDA margin,Adjusted EBITDA divided by total revenue,Revenue includes cost reimbursement revenue; not comparable with company-reported margins
+Q4 2025 adjusted net income,Table 2,"Hilton 487, Hyatt 126, Marriott 695, Wyndham 71; reconciled to each release"
