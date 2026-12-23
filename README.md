@@ -5,7 +5,7 @@ I checked four hotel companies' earnings releases against their SEC filings. Rep
 **Read the guides**
 - [One-page guide for newer readers](Hotel_Earnings_Guide_Short.pdf)
 - [Full 3-page guide](Hotel_Earnings_Guide.pdf)
-- [Analysis notebook](sec-hotels-finpr_2.ipynb)
+- [Analysis notebook](sec-hotels-finpr.ipynb)
 
 ## The question
 
