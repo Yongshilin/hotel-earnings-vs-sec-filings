@@ -4,8 +4,8 @@ I checked four hotel companies' earnings releases against their SEC filings. Rep
 
 ## Try the dashboard
 
-- [Open the interactive dashboard](https://yourusername.github.io/repositoryname/)
-- [Download the Excel version](https://yourusername.github.io/repositoryname/Hotel_FinPR_Dashboard.xlsx)
+- [Open the interactive dashboard](https://yongshilin.github.io/hotel-earnings-vs-sec-filings/)
+- [Download the Excel version](https://yongshilin.github.io/hotel-earnings-vs-sec-filings/Hotel_FinPR_Dashboard.xlsx)
 
 The dashboard shows revenue, net income, adjusted EBITDA and margins for each company and quarter, plus Q4 2025 reported vs. adjusted net income. It has a button to save the page as a PDF.
 
