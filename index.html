@@ -1,0 +1,316 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>US Hotel Groups - Financial PR Dashboard</title>
+<style>
+@page{size:A4 portrait;margin:12mm}
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:20px auto;color:#222;max-width:1100px;padding:0 12px}
+h1{color:#1F3864;margin-bottom:2px;font-size:24px}h3{color:#1F3864;margin-top:22px}
+.sub{color:#666;font-size:13px;margin-bottom:12px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 14px}
+.btn{background:#1F3864;color:#fff;padding:9px 14px;border-radius:4px;text-decoration:none;font-size:14px;border:0;cursor:pointer;font-family:inherit}
+.cards{display:flex;flex-wrap:wrap;gap:10px}
+.card{flex:1 1 220px;background:#f4f6fa;padding:10px 12px;font-size:13px;line-height:1.5;break-inside:avoid}
+.chart{margin:8px 0;break-inside:avoid;page-break-inside:avoid}
+.t{border-collapse:collapse;font-size:12px;width:100%;table-layout:auto}
+.t th{background:#1F3864;color:#fff;padding:5px;text-align:left}
+.t td{padding:4px;border-bottom:1px solid #ddd;vertical-align:top;word-break:break-word;overflow-wrap:anywhere}
+.t tr{break-inside:avoid;page-break-inside:avoid}.t thead{display:table-header-group}
+.url{display:none;font-size:10px;color:#555}
+.note{font-size:12px;color:#555}
+@media print{
+body{margin:0;max-width:none;padding:0;font-size:11px}
+.actions{display:none}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.t{font-size:9.5px}.url{display:block}.card{font-size:11px}
+.pb{break-before:page;page-break-before:always}
+a{color:#222;text-decoration:none}
+}
+</style></head><body>
+<h1>US Hotel Groups: Quarterly Financial PR Dashboard</h1>
+<div class='sub'>Hilton, Hyatt, Marriott, Wyndham | Q3 2025 to Q2 2026 | SEC data checked against earnings releases | Unofficial portfolio project</div>
+<div class='actions'><a class='btn' href='Hotel_FinPR_Dashboard.xlsx' download>Download Excel version</a><button class='btn' onclick='window.print()'>Print or save as PDF</button></div>
+<div class='cards'><div class='card' style='border-top:5px solid #1F3864'><b>Hilton</b> | Q2 2026<br>Revenue $3,341m<br>Net income $482m | EPS $2.10<br>Adj. EBITDA $1,054m (31.5%)</div><div class='card' style='border-top:5px solid #C55A11'><b>Hyatt</b> | Q2 2026<br>Revenue $1,829m<br>Net income $110m | EPS $1.14<br>Adj. EBITDA $297m (16.2%)</div><div class='card' style='border-top:5px solid #2E75B6'><b>Marriott</b> | Q2 2026<br>Revenue $7,071m<br>Net income $766m | EPS $2.90<br>Adj. EBITDA $1,592m (22.5%)</div><div class='card' style='border-top:5px solid #548235'><b>Wyndham</b> | Q2 2026<br>Revenue $375m<br>Net income $102m | EPS $1.36<br>Adj. EBITDA $212m (56.5%)</div></div>
+<div class='chart'><div>                        <script type="text/javascript">window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.0.1.min.js"></script>                <div id="78646492-27fe-4615-9ac3-84aaf90bfd4d" class="plotly-graph-div" style="height:380px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("78646492-27fe-4615-9ac3-84aaf90bfd4d")) {                    Plotly.newPlot(                        "78646492-27fe-4615-9ac3-84aaf90bfd4d",                        [{"hovertemplate":"%{x}\u003cbr\u003eHilton: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HILTON","marker":{"color":"#1F3864"},"name":"Hilton","showlegend":true,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"MAwPDHkLDQ0="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eHyatt: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HYATT","marker":{"color":"#C55A11"},"name":"Hyatt","showlegend":true,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"+gb9BtQGJQc="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eMarriott: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"MARRIOTT","marker":{"color":"#2E75B6"},"name":"Marriott","showlegend":true,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"WRkiGv4Znxs="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eWyndham: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"WYNDHAM","marker":{"color":"#548235"},"name":"Wyndham","showlegend":true,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"fgFOAUcBdwE="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eHilton: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HILTON","marker":{"color":"#1F3864"},"name":"Hilton","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"pAEpAYEB4gE="},"type":"bar","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eHyatt: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HYATT","marker":{"color":"#C55A11"},"name":"Hyatt","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i1","bdata":"z+wmbg=="},"type":"bar","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eMarriott: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"MARRIOTT","marker":{"color":"#2E75B6"},"name":"Marriott","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"2AK9AYgC\u002fgI="},"type":"bar","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eWyndham: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"WYNDHAM","marker":{"color":"#548235"},"name":"Wyndham","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i1","bdata":"acQ9Zg=="},"type":"bar","xaxis":"x2","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.45]},"yaxis":{"anchor":"x","domain":[0.0,1.0]},"xaxis2":{"anchor":"y2","domain":[0.55,1.0]},"yaxis2":{"anchor":"x2","domain":[0.0,1.0]},"annotations":[{"font":{"size":16},"showarrow":false,"text":"Revenue ($m)","x":0.225,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"Net income ($m)","x":0.775,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"}],"margin":{"t":50,"l":40,"r":20,"b":40},"legend":{"orientation":"h","y":1.15},"height":380,"barmode":"group"},                        {"responsive": true, "displaylogo": false}                    )                };            </script>        </div></div><div class='chart'><div>                            <div id="723bbc0e-a34b-4250-8d59-790d30d147ed" class="plotly-graph-div" style="height:380px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("723bbc0e-a34b-4250-8d59-790d30d147ed")) {                    Plotly.newPlot(                        "723bbc0e-a34b-4250-8d59-790d30d147ed",                        [{"hovertemplate":"%{x}\u003cbr\u003eHilton: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HILTON","marker":{"color":"#1F3864"},"name":"Hilton","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"0AOyA4UDHgQ="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eHyatt: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HYATT","marker":{"color":"#C55A11"},"name":"Hyatt","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"FgEWAQoBKQE="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eMarriott: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"MARRIOTT","marker":{"color":"#2E75B6"},"name":"Marriott","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"RQV6BXYFOAY="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eWyndham: $%{y:,.0f}m\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"WYNDHAM","marker":{"color":"#548235"},"name":"Wyndham","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"i2","bdata":"1QClAJwA1AA="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eHilton: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HILTON","marker":{"color":"#1F3864"},"mode":"lines+markers","name":"Hilton","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"gzRIgzRIP0A7roUMB6U+QJS7WLZ0rT5Ah7P9FSWMP0A="},"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eHyatt: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HYATT","marker":{"color":"#C55A11"},"mode":"lines+markers","name":"Hyatt","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"Cd+udoohL0BRaPM3LRQvQKg3velNby5Au9UVlAY9MEA="},"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eMarriott: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"MARRIOTT","marker":{"color":"#2E75B6"},"mode":"lines+markers","name":"Marriott","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"8tU5tv3JNEBSsoYg5\u002fQ0QPNangqKAjVANVGj\u002f7WDNkA="},"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eWyndham: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"WYNDHAM","marker":{"color":"#548235"},"mode":"lines+markers","name":"Wyndham","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"Zkz5OizhS0B5529xWrNIQKf9ZAls2kdARURERERETEA="},"type":"scatter","xaxis":"x2","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.45]},"yaxis":{"anchor":"x","domain":[0.0,1.0]},"xaxis2":{"anchor":"y2","domain":[0.55,1.0]},"yaxis2":{"anchor":"x2","domain":[0.0,1.0]},"annotations":[{"font":{"size":16},"showarrow":false,"text":"Adjusted EBITDA ($m)","x":0.225,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"Adjusted EBITDA as % of revenue","x":0.775,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"}],"margin":{"t":50,"l":40,"r":20,"b":40},"legend":{"orientation":"h","y":1.15},"height":380,"barmode":"group"},                        {"responsive": true, "displaylogo": false}                    )                };            </script>        </div></div><div class='chart'><div>                            <div id="a552d34c-1548-4ab1-a665-62498adc8c5d" class="plotly-graph-div" style="height:380px; width:100%;"></div>            <script type="text/javascript">                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("a552d34c-1548-4ab1-a665-62498adc8c5d")) {                    Plotly.newPlot(                        "a552d34c-1548-4ab1-a665-62498adc8c5d",                        [{"marker":{"color":"#7F7F7F"},"name":"Reported (GAAP)","x":["Hilton","Hyatt","Marriott","Wyndham"],"y":{"dtype":"i2","bdata":"KQHs\u002f70BxP8="},"type":"bar","xaxis":"x","yaxis":"y"},{"marker":{"color":"#BF9000"},"name":"Adjusted","x":["Hilton","Hyatt","Marriott","Wyndham"],"y":{"dtype":"i2","bdata":"5wF+ALcCRwA="},"type":"bar","xaxis":"x","yaxis":"y"},{"hovertemplate":"%{x}\u003cbr\u003eHilton: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HILTON","marker":{"color":"#1F3864"},"mode":"lines+markers","name":"Hilton","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"xU7sxE7sKkA9AsuQ8j0jQCNx3kicNypATCk57ofaLEA="},"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eHyatt: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"HYATT","marker":{"color":"#C55A11"},"mode":"lines+markers","name":"Hyatt","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"TYUbINDyBcA7i+8uGOPxvxaykIUsZAFAMSCSfI4OGEA="},"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eMarriott: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"MARRIOTT","marker":{"color":"#2E75B6"},"mode":"lines+markers","name":"Marriott","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"D7QM7h5wJkCGP6I4XJsaQJ7+7RUdeiNAmwpFU3yqJUA="},"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hovertemplate":"%{x}\u003cbr\u003eWyndham: %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"WYNDHAM","marker":{"color":"#548235"},"mode":"lines+markers","name":"Wyndham","showlegend":false,"x":["Q3 2025","Q4 2025","Q1 2026","Q2 2026"],"y":{"dtype":"f8","bdata":"b5PuMqZ8O0Cev8VpzfYxwHlqyACJpzJANDMzMzMzO0A="},"type":"scatter","xaxis":"x2","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"#C8D4E3","linecolor":"#C8D4E3","minorgridcolor":"#C8D4E3","startlinecolor":"#2a3f5f"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"#C8D4E3"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"light"},"paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""},"bgcolor":"white","radialaxis":{"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"yaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"},"zaxis":{"backgroundcolor":"white","gridcolor":"#DFE8F3","gridwidth":2,"linecolor":"#EBF0F8","showbackground":true,"ticks":"","zerolinecolor":"#EBF0F8"}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"ternary":{"aaxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"baxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""},"bgcolor":"white","caxis":{"gridcolor":"#DFE8F3","linecolor":"#A2B1C6","ticks":""}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#EBF0F8","linecolor":"#EBF0F8","ticks":"","title":{"standoff":15},"zerolinecolor":"#EBF0F8","zerolinewidth":2}}},"xaxis":{"anchor":"y","domain":[0.0,0.45]},"yaxis":{"anchor":"x","domain":[0.0,1.0]},"xaxis2":{"anchor":"y2","domain":[0.55,1.0]},"yaxis2":{"anchor":"x2","domain":[0.0,1.0]},"annotations":[{"font":{"size":16},"showarrow":false,"text":"Q4 2025: reported vs adjusted net income ($m)","x":0.225,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"Net income as % of revenue","x":0.775,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"}],"margin":{"t":50,"l":40,"r":20,"b":40},"legend":{"orientation":"h","y":1.15},"height":380,"barmode":"group"},                        {"responsive": true, "displaylogo": false}                    )                };            </script>        </div></div>
+<h3>Messages for IR briefing</h3><ul><li>Hilton: Q2 2026 revenue $3,341m, net income $482m, adjusted EBITDA $1,054m (31.5% of revenue).</li><li>Hyatt: Q2 2026 revenue $1,829m, net income $110m, adjusted EBITDA $297m (16.2% of revenue).</li><li>Marriott: Q2 2026 revenue $7,071m, net income $766m, adjusted EBITDA $1,592m (22.5% of revenue).</li><li>Wyndham: Q2 2026 revenue $375m, net income $102m, adjusted EBITDA $212m (56.5% of revenue).</li><li>Hilton Q4 2025: reported net income $297m vs adjusted $487m (gap $190m); expect questions on the adjustments.</li><li>Hyatt Q4 2025: reported net income $-20m vs adjusted $126m (gap $146m); expect questions on the adjustments.</li><li>Marriott Q4 2025: reported net income $445m vs adjusted $695m (gap $250m); expect questions on the adjustments.</li><li>Wyndham Q4 2025: reported net income $-60m vs adjusted $71m (gap $131m); expect questions on the adjustments.</li><li>Data quality: 15 of 16 company-quarters tie to SEC filings within tolerance (Wyndham Q4 2025 EPS differs by 0.04, explained in the data log).</li></ul>
+<h3 class='pb'>Detail</h3><table border="1" class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Company</th>
+      <th>Quarter</th>
+      <th>Revenue $m</th>
+      <th>Net income $m</th>
+      <th>EPS $</th>
+      <th>Adj. EBITDA $m</th>
+      <th>EBITDA %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hilton</td>
+      <td>Q3 2025</td>
+      <td>3120</td>
+      <td>420</td>
+      <td>1.78</td>
+      <td>976</td>
+      <td>31.28</td>
+    </tr>
+    <tr>
+      <td>Hilton</td>
+      <td>Q4 2025</td>
+      <td>3087</td>
+      <td>297</td>
+      <td>1.27</td>
+      <td>946</td>
+      <td>30.64</td>
+    </tr>
+    <tr>
+      <td>Hilton</td>
+      <td>Q1 2026</td>
+      <td>2937</td>
+      <td>385</td>
+      <td>1.66</td>
+      <td>901</td>
+      <td>30.68</td>
+    </tr>
+    <tr>
+      <td>Hilton</td>
+      <td>Q2 2026</td>
+      <td>3341</td>
+      <td>482</td>
+      <td>2.10</td>
+      <td>1054</td>
+      <td>31.55</td>
+    </tr>
+    <tr>
+      <td>Hyatt</td>
+      <td>Q3 2025</td>
+      <td>1786</td>
+      <td>-49</td>
+      <td>-0.51</td>
+      <td>278</td>
+      <td>15.57</td>
+    </tr>
+    <tr>
+      <td>Hyatt</td>
+      <td>Q4 2025</td>
+      <td>1789</td>
+      <td>-20</td>
+      <td>-0.21</td>
+      <td>278</td>
+      <td>15.54</td>
+    </tr>
+    <tr>
+      <td>Hyatt</td>
+      <td>Q1 2026</td>
+      <td>1748</td>
+      <td>38</td>
+      <td>0.40</td>
+      <td>266</td>
+      <td>15.22</td>
+    </tr>
+    <tr>
+      <td>Hyatt</td>
+      <td>Q2 2026</td>
+      <td>1829</td>
+      <td>110</td>
+      <td>1.14</td>
+      <td>297</td>
+      <td>16.24</td>
+    </tr>
+    <tr>
+      <td>Marriott</td>
+      <td>Q3 2025</td>
+      <td>6489</td>
+      <td>728</td>
+      <td>2.67</td>
+      <td>1349</td>
+      <td>20.79</td>
+    </tr>
+    <tr>
+      <td>Marriott</td>
+      <td>Q4 2025</td>
+      <td>6690</td>
+      <td>445</td>
+      <td>1.65</td>
+      <td>1402</td>
+      <td>20.96</td>
+    </tr>
+    <tr>
+      <td>Marriott</td>
+      <td>Q1 2026</td>
+      <td>6654</td>
+      <td>648</td>
+      <td>2.43</td>
+      <td>1398</td>
+      <td>21.01</td>
+    </tr>
+    <tr>
+      <td>Marriott</td>
+      <td>Q2 2026</td>
+      <td>7071</td>
+      <td>766</td>
+      <td>2.90</td>
+      <td>1592</td>
+      <td>22.51</td>
+    </tr>
+    <tr>
+      <td>Wyndham</td>
+      <td>Q3 2025</td>
+      <td>382</td>
+      <td>105</td>
+      <td>1.36</td>
+      <td>213</td>
+      <td>55.76</td>
+    </tr>
+    <tr>
+      <td>Wyndham</td>
+      <td>Q4 2025</td>
+      <td>334</td>
+      <td>-60</td>
+      <td>-0.80</td>
+      <td>165</td>
+      <td>49.40</td>
+    </tr>
+    <tr>
+      <td>Wyndham</td>
+      <td>Q1 2026</td>
+      <td>327</td>
+      <td>61</td>
+      <td>0.80</td>
+      <td>156</td>
+      <td>47.71</td>
+    </tr>
+    <tr>
+      <td>Wyndham</td>
+      <td>Q2 2026</td>
+      <td>375</td>
+      <td>102</td>
+      <td>1.36</td>
+      <td>212</td>
+      <td>56.53</td>
+    </tr>
+  </tbody>
+</table>
+<h3 class='pb'>Data log</h3><table border="1" class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>item</th>
+      <th>detail</th>
+      <th>note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Dataset</td>
+      <td>SEC financial statement data (Kaggle: /kaggle/input/datasets/yurilynn/financialpr/financialpr)</td>
+      <td>Source for revenue, net income and diluted EPS checks</td>
+    </tr>
+    <tr>
+      <td>SEC folder 2025q4</td>
+      <td>Q3 2025 10-Qs</td>
+      <td>Single-quarter values</td>
+    </tr>
+    <tr>
+      <td>SEC folder 2026q1</td>
+      <td>FY2025 10-Ks</td>
+      <td>Used with Q3 10-Qs to derive Q4 2025</td>
+    </tr>
+    <tr>
+      <td>SEC folder 2026q2</td>
+      <td>Q1 2026 10-Qs</td>
+      <td>Single-quarter values</td>
+    </tr>
+    <tr>
+      <td>SEC folder 2026q3</td>
+      <td>Q2 2026 10-Qs</td>
+      <td>Single-quarter values</td>
+    </tr>
+    <tr>
+      <td>Release figures</td>
+      <td>Typed by hand from each earnings release (Exhibit 99.1)</td>
+      <td>Revenue, net income, diluted EPS, adjusted measures; source URLs listed below</td>
+    </tr>
+    <tr>
+      <td>Q4 2025 derivation</td>
+      <td>Full year minus nine months</td>
+      <td>Revenue and net income match releases for all four; EPS is approximate</td>
+    </tr>
+    <tr>
+      <td>Wyndham Q4 2025 EPS</td>
+      <td>Release -0.80 vs derived -0.76 (difference 0.04)</td>
+      <td>Subtraction method and changing share counts; revenue and net income match exactly. Difference exceeds the 0.03 tolerance for derived Q4, so this is the one company-quarter that does not tie (15 of 16 tie)</td>
+    </tr>
+    <tr>
+      <td>Hilton net income</td>
+      <td>Attributable to Hilton stockholders</td>
+      <td>Total net income is 1M higher in Q3 (421 vs 420) and in Q4 (298 vs 297) because of noncontrolling interests</td>
+    </tr>
+    <tr>
+      <td>Hyatt Adjusted EBITDA</td>
+      <td>Definition changed in Q1 2026</td>
+      <td>Q3 and Q4 2025 shown recast (278, 278); originally reported 291, 292</td>
+    </tr>
+    <tr>
+      <td>Adjusted EBITDA</td>
+      <td>Not in SEC financial statement data</td>
+      <td>Taken from releases only; each company defines it differently</td>
+    </tr>
+    <tr>
+      <td>EBITDA margin</td>
+      <td>Adjusted EBITDA divided by total revenue</td>
+      <td>Revenue includes cost reimbursement revenue; not comparable with company-reported margins</td>
+    </tr>
+    <tr>
+      <td>Q4 2025 adjusted net income</td>
+      <td>Table 2</td>
+      <td>Hilton 487, Hyatt 126, Marriott 695, Wyndham 71; reconciled to each release</td>
+    </tr>
+    <tr>
+      <td>Dashboard inputs</td>
+      <td>Tables chk (release vs SEC), ebitda, and Table 2 (reported vs adjusted net income)</td>
+      <td>Dashboard calculates no new source data; it reuses the tables above</td>
+    </tr>
+    <tr>
+      <td>Dashboard metrics</td>
+      <td>Net margin = net income / revenue; adjusted EBITDA margin = adjusted EBITDA / revenue</td>
+      <td>Calculated from release figures; both are in percent of total revenue</td>
+    </tr>
+    <tr>
+      <td>Dashboard period</td>
+      <td>Q3 2025 to Q2 2026 (four quarters)</td>
+      <td>No prior-year release figures, so no year-over-year growth is shown</td>
+    </tr>
+    <tr>
+      <td>Dashboard messages</td>
+      <td>Generated by code from the tables</td>
+      <td>Plain-English lines for IR briefings; review wording before sharing</td>
+    </tr>
+    <tr>
+      <td>Data quality line</td>
+      <td>Count of company-quarters that tie to SEC within tolerance</td>
+      <td>Tolerance: revenue and net income within 0.5M; EPS within 0.005 (0.03 for derived Q4)</td>
+    </tr>
+    <tr>
+      <td>Not included</td>
+      <td>RevPAR, net rooms growth, guidance, cash flow</td>
+      <td>Not in SEC data or not yet collected; analysts often ask about these</td>
+    </tr>
+    <tr>
+      <td>Dashboard files</td>
+      <td>Hotel_FinPR_Dashboard.xlsx, index.html, dashboard_data.csv</td>
+      <td>Saved in portfolio_outputs; web page loads charts from a public Plotly link</td>
+    </tr>
+    <tr>
+      <td>Status</td>
+      <td>Unofficial portfolio project</td>
+      <td>Not affiliated with Hilton, Hyatt, Marriott or Wyndham; GAAP and non-GAAP figures are from public documents</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Release sources</h3><table class='t'><tr><th>Release</th><th>Document</th></tr><tr><td>Hilton Q3 2025</td><td><a href='https://www.sec.gov/Archives/edgar/data/1585689/000158568925000158/q32025earningsrelease.htm'>8-K Exhibit 99.1, Oct 22, 2025</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1585689/000158568925000158/q32025earningsrelease.htm</div></td></tr><tr><td>Hilton Q4 2025</td><td><a href='https://www.sec.gov/Archives/edgar/data/1585689/000158568926000005/q42025earningsrelease.htm'>8-K Exhibit 99.1, Feb 11, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1585689/000158568926000005/q42025earningsrelease.htm</div></td></tr><tr><td>Hilton Q1 2026</td><td><a href='https://www.sec.gov/Archives/edgar/data/1585689/000158568926000031/q12026earningsrelease.htm'>8-K Exhibit 99.1, Apr 28, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1585689/000158568926000031/q12026earningsrelease.htm</div></td></tr><tr><td>Hilton Q2 2026</td><td><a href='https://www.sec.gov/Archives/edgar/data/1585689/000158568926000042/q22026earningsrelease.htm'>8-K Exhibit 99.1, Jul 28, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1585689/000158568926000042/q22026earningsrelease.htm</div></td></tr><tr><td>Hyatt Q3 2025</td><td><a href='https://newsroom.hyatt.com/Q3-2025-earnings'>Hyatt newsroom release, Nov 6, 2025</a><div class='url'>https://newsroom.hyatt.com/Q3-2025-earnings</div></td></tr><tr><td>Hyatt Q4 2025</td><td><a href='https://www.sec.gov/Archives/edgar/data/1468174/000146817426000004/q42025earningsrelease.htm'>8-K Exhibit 99.1, Feb 12, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1468174/000146817426000004/q42025earningsrelease.htm</div></td></tr><tr><td>Hyatt Q1 2026</td><td><a href='https://www.sec.gov/Archives/edgar/data/1468174/000146817426000013/q12026earningsrelease.htm'>8-K Exhibit 99.1, Apr 30, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1468174/000146817426000013/q12026earningsrelease.htm</div></td></tr><tr><td>Hyatt Q2 2026</td><td><a href='https://newsroom.hyatt.com/Q2-2026-Earnings-Release'>Hyatt newsroom release, Jul 30, 2026</a><div class='url'>https://newsroom.hyatt.com/Q2-2026-Earnings-Release</div></td></tr><tr><td>Marriott Q3 2025</td><td><a href='https://news.marriott.com/news/2025/11/04/marriott-international-reports-third-quarter-2025-results'>Marriott news release, Nov 4, 2025</a><div class='url'>https://news.marriott.com/news/2025/11/04/marriott-international-reports-third-quarter-2025-results</div></td></tr><tr><td>Marriott Q4 2025</td><td><a href='https://www.sec.gov/Archives/edgar/data/1048286/000104828626000005/mar-2025q4xex99earningsrel.htm'>8-K Exhibit 99, Feb 10, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1048286/000104828626000005/mar-2025q4xex99earningsrel.htm</div></td></tr><tr><td>Marriott Q1 2026</td><td><a href='https://www.sec.gov/Archives/edgar/data/1048286/000104828626000012/mar-2026q1xex99earningsrel.htm'>8-K Exhibit 99, May 6, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1048286/000104828626000012/mar-2026q1xex99earningsrel.htm</div></td></tr><tr><td>Marriott Q2 2026</td><td><a href='https://news.marriott.com/news/2026/08/03/marriott-international-reports-second-quarter-2026-results'>Marriott news release, Aug 3, 2026</a><div class='url'>https://news.marriott.com/news/2026/08/03/marriott-international-reports-second-quarter-2026-results</div></td></tr><tr><td>Wyndham Q3 2025</td><td><a href='https://investor.wyndhamhotels.com/financial-information/all-sec-filings/content/0001722684-25-000052/0001722684-25-000052.pdf'>8-K with Exhibit 99.1 (PDF), Oct 22, 2025</a><div class='url'>https://investor.wyndhamhotels.com/financial-information/all-sec-filings/content/0001722684-25-000052/0001722684-25-000052.pdf</div></td></tr><tr><td>Wyndham Q4 2025</td><td><a href='https://www.sec.gov/Archives/edgar/data/1722684/000172268426000004/exhibit99120251231.htm'>8-K Exhibit 99.1, Feb 18, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1722684/000172268426000004/exhibit99120251231.htm</div></td></tr><tr><td>Wyndham Q1 2026</td><td><a href='https://www.sec.gov/Archives/edgar/data/1722684/000172268426000057/exhibit9912026331.htm'>8-K Exhibit 99.1, Apr 29, 2026</a><div class='url'>https://www.sec.gov/Archives/edgar/data/1722684/000172268426000057/exhibit9912026331.htm</div></td></tr><tr><td>Wyndham Q2 2026</td><td><a href='https://investor.wyndhamhotels.com/financial-information/all-sec-filings/content/0001722684-26-000072/exhibit9912026630.htm'>Exhibit 99.1, Jul 22, 2026</a><div class='url'>https://investor.wyndhamhotels.com/financial-information/all-sec-filings/content/0001722684-26-000072/exhibit9912026630.htm</div></td></tr></table>
+<p class='note'>Adjusted EBITDA and adjusted net income are each company's own non-GAAP definitions, taken from earnings releases. Revenue includes pass-through cost reimbursements, so margins are not comparable across companies.</p>
+<script>
+function rs(){document.querySelectorAll('.js-plotly-plot').forEach(function(p){try{Plotly.Plots.resize(p)}catch(e){}})}
+window.addEventListener('beforeprint',rs);window.addEventListener('afterprint',rs);
+</script></body></html>
