@@ -2,6 +2,13 @@
 
 I checked four hotel companies' earnings releases against their SEC filings. Reported figures matched. Adjusted profits did not match reported ones, and in Q4 2025 they were \$131M to \$250M higher.
 
+## Try the dashboard
+
+- [Open the interactive dashboard](https://yourusername.github.io/repositoryname/)
+- [Download the Excel version](https://yourusername.github.io/repositoryname/Hotel_FinPR_Dashboard.xlsx)
+
+The dashboard shows revenue, net income, adjusted EBITDA and margins for each company and quarter, plus Q4 2025 reported vs. adjusted net income. It has a button to save the page as a PDF.
+
 **Read the guides**
 - [One-page guide for newer readers](Hotel_Earnings_Guide_Short.pdf)
 - [Full 3-page guide](Hotel_Earnings_Guide.pdf)
@@ -25,6 +32,7 @@ Do the numbers in a hotel company's earnings release agree with what the company
 3. Q4 2025 is calculated as the full year minus the first nine months, because annual reports do not show the fourth quarter alone.
 4. Compared reported and adjusted net income for Q4 2025 and confirmed each company's reconciliation adds up.
 5. Tabulated Adjusted EBITDA, which does not appear in SEC financial statements, from the releases.
+6. Built an interactive dashboard (PDF and excel version can be downloaded in the web) and Excel workbook from the checked tables.
 
 ## Findings
 
@@ -45,7 +53,7 @@ Do the numbers in a hotel company's earnings release agree with what the company
 - [Adjusted EBITDA by quarter](outputs/adjusted_ebitda_by_quarter.csv)
 - [Source check, all rows](outputs/source_check_all.csv)
 - [Data log](outputs/data_log.csv)
-
+- Interactive dashboard (`index.html`) and Excel version (`Hotel_FinPR_Dashboard.xlsx`)
 
 ## Repository contents
 
